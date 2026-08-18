@@ -35,8 +35,3 @@ Each writeup covers: what the room/lab was about, the tools and methodology I us
 | 12 | [Python Basics (In Progress)](writeups/12-python-basics.md) | Scripting fundamentals |
 | 11 | [Networking Foundations (CCNA 200-301)](writeups/11-networking-foundations-ccna.md) | Core networking theory |
 | 12 | [Python Basics](writeups/12-python-basics.md) | Scripting fundamentals (in progress) |
-
-Feel free to reach out if you'd like to discuss any of these labs or collaborate.
-
----
-*This portfolio is a living document — updated as I progress through the roadmap.*
