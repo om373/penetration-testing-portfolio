@@ -4,27 +4,18 @@ Hi, I'm Elsheref — a cybersecurity specialization student (expected graduation
 
 This repository documents my hands-on learning journey through TryHackMe, OverTheWire, and self-guided study. I use it to track real, practical work — not just theory — as I move through a structured roadmap toward certifications (eJPT → OSCP) and eventually real-world work (SOC Analyst / internships / bug bounty).
 
-## 🗺️ Roadmap
 
-| Phase | Focus | Status |
-|---|---|---|
-| 1 | Foundations (Networking - CCNA, Linux basics) | ✅ Done |
-| 2 | Hands-on Basics (TryHackMe Jr Penetration Tester path) | 🔄 In Progress |
-| 3 | Specialization | ⏳ Upcoming |
-| 4 | Certifications (eJPT → OSCP) | ⏳ Upcoming |
-| 5 | Real-World Application (bug bounty, job hunting) | ⏳ Upcoming |
-
-## 🛠️ Tools I've Worked With
+##  Tools I've Worked With
 
 `Nmap` `Metasploit` `searchsploit` `Netcat` `Telnet` `curl` `gobuster` `Hydra` `Wireshark / tcpdump` `SSH` `dig / nslookup` `Shodan` `DNSDumpster`
 
-## 📚 Prior Foundational Study
+##  Prior Foundational Study
 
 - CCNA 200-301 (networking fundamentals)
 - Linux fundamentals (command line, permissions, file system)
 - Python basics (currently reinforcing through CS50P)
 
-## 📝 Writeups / Completed Labs
+##  Writeups / Completed Labs
 
 Each writeup covers: what the room/lab was about, the tools and methodology I used, key commands, and what I actually learned from it.
 
@@ -45,7 +36,7 @@ Each writeup covers: what the room/lab was about, the tools and methodology I us
 | 11 | [Networking Foundations (CCNA 200-301)](writeups/11-networking-foundations-ccna.md) | Core networking theory |
 | 12 | [Python Basics](writeups/12-python-basics.md) | Scripting fundamentals (in progress) |
 
-## 📬 Contact
+##  Contact
 
 Feel free to reach out if you'd like to discuss any of these labs or collaborate.
 
