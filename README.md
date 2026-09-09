@@ -4,18 +4,27 @@ Hi, I'm Elsheref — a cybersecurity specialization student (expected graduation
 
 This repository documents my hands-on learning journey through TryHackMe, OverTheWire, and self-guided study. I use it to track real, practical work — not just theory — as I move through a structured roadmap toward certifications (eJPT → OSCP) and eventually real-world work (SOC Analyst / internships / bug bounty).
 
+## 🗺️ Roadmap
 
-##  Tools I've Worked With
+| Phase | Focus | Status |
+|---|---|---|
+| 1 | Foundations (Networking - CCNA, Linux basics, Python basics) | ✅ Done |
+| 2 | Hands-on Basics (Recon, Nmap, Web App Security, Burp Suite, Web Vulnerabilities, practical machines) | 🔄 In Progress |
+| 3 | Specialization (PortSwigger Web Security Academy, Python automation) | ⏳ Upcoming |
+| 4 | Certifications (eJPT → OSCP) | ⏳ Upcoming |
+| 5 | Real-World Application (bug bounty, job hunting) | ⏳ Upcoming |
 
-`Nmap` `Metasploit` `searchsploit` `Netcat` `Telnet` `curl` `gobuster` `Hydra` `Wireshark / tcpdump` `SSH` `dig / nslookup` `Shodan` `DNSDumpster`
+## 🛠️ Tools I've Worked With
 
-##  Prior Foundational Study
+`Nmap` `Metasploit` `Burp Suite` `searchsploit` `gobuster` `Netcat` `Telnet` `curl` `Hydra` `John the Ripper` `Wireshark / tcpdump` `SSH` `dig / nslookup` `Shodan` `DNSDumpster`
+
+## 📚 Prior Foundational Study
 
 - CCNA 200-301 (networking fundamentals)
 - Linux fundamentals (command line, permissions, file system)
 - Python basics (currently reinforcing through CS50P)
 
-##  Writeups / Completed Labs
+## 📝 Writeups / Completed Labs
 
 Each writeup covers: what the room/lab was about, the tools and methodology I used, key commands, and what I actually learned from it.
 
@@ -33,5 +42,18 @@ Each writeup covers: what the room/lab was about, the tools and methodology I us
 | 10 | [OverTheWire: Bandit](writeups/10-overthewire-bandit.md) | Linux / CLI wargame |
 | 11 | [Networking Foundations (CCNA 200-301)](writeups/11-networking-foundations-ccna.md) | Core networking theory |
 | 12 | [Python Basics (In Progress)](writeups/12-python-basics.md) | Scripting fundamentals |
-| 11 | [Networking Foundations (CCNA 200-301)](writeups/11-networking-foundations-ccna.md) | Core networking theory |
-| 12 | [Python Basics](writeups/12-python-basics.md) | Scripting fundamentals (in progress) |
+| 13 | [Blue — EternalBlue (MS17-010)](writeups/13-blue-eternalblue.md) | Windows SMB exploitation + hash cracking |
+| 14 | [Vulnversity](writeups/14-vulnversity.md) | File upload exploitation + SUID privesc |
+| 15 | [Penetration Testing Foundations](writeups/15-penetration-testing-foundations.md) | Pentest types, RoE, methodology |
+| 16 | [Network Reconnaissance](writeups/16-network-reconnaissance.md) | Mapping a network's hosts and services |
+| 17 | [Nmap: Advanced Scanning](writeups/17-nmap-advanced-scanning.md) | Advanced scans, NSE, post-scan analysis |
+| 18 | [Web Application Security Fundamentals](writeups/18-web-application-security-fundamentals.md) | Content discovery, app mapping, server attacks |
+| 19 | [Burp Suite](writeups/19-burp-suite.md) | Proxy, Repeater, Intruder, Extensions |
+| 20 | [Web Application Vulnerabilities I](writeups/20-web-application-vulnerabilities-1.md) | SQLi, CSRF, XSS, SSRF, IDOR |
+
+## 📬 Contact
+
+Feel free to reach out if you'd like to discuss any of these labs or collaborate.
+
+---
+*This portfolio is a living document — updated as I progress through the roadmap.*
