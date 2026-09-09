@@ -1,6 +1,6 @@
 # Cybersecurity / Penetration Testing Learning Portfolio
 
-Hi, I'm Elsheref — a cybersecurity specialization student (expected graduation 2029) working toward becoming a professional penetration tester.
+Hi, I'm omar elsheref — a cybersecurity specialization student (expected graduation 2029) working toward becoming a professional penetration tester.
 
 This repository documents my hands-on learning journey through TryHackMe, OverTheWire, and self-guided study. I use it to track real, practical work — not just theory — as I move through a structured roadmap toward certifications (eJPT → OSCP) and eventually real-world work (SOC Analyst / internships / bug bounty).
 
