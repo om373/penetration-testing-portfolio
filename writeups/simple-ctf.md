@@ -1,4 +1,4 @@
-# SIMPLE CTF 
+# Simple CTF
 
 **Platform:** TryHackMe  
 **Focus:** Linux Privilege Escalation, Web Enumeration, SQL Injection
@@ -34,7 +34,7 @@ Since HTTP was available, I decided to start by exploring the web application.
 I used Gobuster to look for hidden directories and discover more about the web server.
 
 ```
-gobuster -e -u {MACHINE_IP} -w dir_wordlist.txt
+gobuster dir -e -u http://{MACHINE_IP} -w dir_wordlist.txt
 ```
 
 One of the results caught my attention:
@@ -82,7 +82,7 @@ At this point, I had identified a potential vulnerability in the web application
 I used the publicly available Python exploit (46635.py) against the target.
 
 ```
-python3 46635.py -u http://10.10.117.187/simple/ -w rockyou.txt -c
+python3 46635.py -u http://{MACHINE_IP}/simple/ -w rockyou.txt -c
 ```
 
 The exploit returned the following information:
@@ -140,7 +140,7 @@ The output was:
 {USER_FLAG}
 ```
 
-I had now obtained the user flag
+I had now obtained the user flag.
 
 ---
 
@@ -228,7 +228,7 @@ The command returned:
 I then read the file:
 
 ```
-cat root.txt
+cat /root/root.txt
 ```
 
 And got the final flag:

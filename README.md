@@ -9,14 +9,24 @@ This repository documents my hands-on learning journey through TryHackMe, OverTh
 | Phase | Focus | Status |
 |---|---|---|
 | 1 | Foundations (Networking - CCNA, Linux basics, Python basics) | Done |
-| 2 | Hands-on Basics (Recon, Nmap, Web App Security, Burp Suite, Web Vulnerabilities, practical machines) |  In Progress |
-| 3 | Specialization (PortSwigger Web Security Academy, Python automation) |  Upcoming |
+| 2 | Hands-on Basics (Recon, Nmap, Web App Security, Burp Suite, Web Vulnerabilities, practical machines) | In Progress |
+| 3 | Specialization (PortSwigger Web Security Academy, Python automation) | Upcoming |
 | 4 | Certifications (eJPT → OSCP) | Upcoming |
-| 5 | Real-World Application (bug bounty, job hunting) |  Upcoming |
+| 5 | Real-World Application (bug bounty, job hunting) | Upcoming |
+
+## Completed Coursework (TryHackMe Jr. Penetration Tester Path)
+
+- Vulnerability Knowledge: vulnerability databases, scanning tools, identification techniques
+- OWASP Top 10 (2025)
+- Password Attacks
+- Metasploit and Exploitation
+- Privilege Escalation: Linux and Windows (Windows practiced through HackTheBox Academy); final challenge rooms still remaining
+
+Next module: Active Directory Security Testing Basics.
 
 ## Tools I've Worked With
 
-`Nmap` `Metasploit` `Burp Suite` `searchsploit` `gobuster` `Netcat` `Telnet` `curl` `Hydra` `John the Ripper` `Wireshark / tcpdump` `SSH` `dig / nslookup` `Shodan` `DNSDumpster`
+`Nmap` `Metasploit` `Burp Suite` `searchsploit` `gobuster` `Netcat` `Telnet` `curl` `Hydra` `John the Ripper` `Nikto` `OpenVAS` `msfvenom` `Wireshark / tcpdump` `SSH` `dig / nslookup` `Shodan` `DNSDumpster`
 
 ## Prior Foundational Study
 
@@ -24,7 +34,7 @@ This repository documents my hands-on learning journey through TryHackMe, OverTh
 - Linux fundamentals (command line, permissions, file system)
 - Python basics (currently reinforcing through CS50P)
 
-##  Writeups / Completed Labs
+## Writeups / Completed Labs
 
 Each writeup covers: what the room/lab was about, the tools and methodology I used, key commands, and what I actually learned from it.
 
@@ -50,8 +60,9 @@ Each writeup covers: what the room/lab was about, the tools and methodology I us
 | 18 | [Web Application Security Fundamentals](writeups/web-application-security-fundamentals.md) | Content discovery, app mapping, server attacks |
 | 19 | [Burp Suite](writeups/burp-suite.md) | Proxy, Repeater, Intruder, Extensions |
 | 20 | [Web Application Vulnerabilities I](writeups/web-application-vulnerabilities-1.md) | SQLi, CSRF, XSS, SSRF, IDOR |
+| 21 | [Simple CTF](writeups/simple-ctf.md) | Unguided room: web enumeration, SQL injection, Linux privilege escalation |
 
-##  Contact
+## Contact
 
 Feel free to reach out if you'd like to discuss any of these labs or collaborate.
 
