@@ -48,6 +48,13 @@ Practical work: the targets I worked on, the approach I took, and what I learned
 | [OverTheWire: Bandit](writeups/overthewire-bandit.md) | Linux / CLI wargame |
 | [OHsint](writeups/ohsint.md) | OSINT / Open Source Intelligence |
 
+## Additional Practice (write-ups not yet published)
+
+- Web Application Vulnerabilities II: File Inclusion, Command Injection, API Pentesting, Session Management, Broken Authentication
+- OWASP Juice Shop: SQL Injection, XSS, CSRF, IDOR and SSRF
+- PortSwigger Web Security Academy labs: path traversal, OS command injection, authentication, API testing, SSRF
+- Local lab (lfi-labs): LFI/RFI and PHP wrappers
+
 ## Study Notes
 
 Summaries of concepts and tools from coursework.
