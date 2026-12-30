@@ -2,7 +2,7 @@
 
 Hi, I'm omar elsheref — a cybersecurity specialization student (expected graduation 2029) working toward becoming a professional penetration tester.
 
-This repository documents my hands-on learning journey through TryHackMe, OverTheWire, and self-guided study. I use it to track real, practical work — not just theory — as I move through a structured roadmap toward certifications (eJPT → OSCP) and eventually real-world work (SOC Analyst / internships / bug bounty).
+This repository documents my hands-on learning journey through TryHackMe, OverTheWire, and self-guided study. I use it to track real, practical work — not just theory — as I move through a structured roadmap toward certifications (eJPT → OSCP) and eventually real-world work (red teaming / internships / bug bounty).
 
 ## Roadmap
 
@@ -69,7 +69,6 @@ Summaries of concepts and tools from coursework.
 | [Burp Suite](writeups/burp-suite.md) | Proxy, Repeater, Intruder, Extensions |
 | [Web Application Vulnerabilities I](writeups/web-application-vulnerabilities-1.md) | SQLi, CSRF, XSS, SSRF, IDOR |
 
-## Contact
 
 Feel free to reach out if you'd like to discuss any of these labs or collaborate.
 
