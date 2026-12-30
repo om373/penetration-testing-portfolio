@@ -34,33 +34,40 @@ Next module: Active Directory Security Testing Basics.
 - Linux fundamentals (command line, permissions, file system)
 - Python basics (currently reinforcing through CS50P)
 
-## Writeups / Completed Labs
+## Hands-on Labs and Machines
 
-Each writeup covers: what the room/lab was about, the tools and methodology I used, key commands, and what I actually learned from it.
+Practical work: the targets I worked on, the approach I took, and what I learned.
 
 | Room / Lab | Topic |
 |---|---|
-| [OHsint](writeups/ohsint.md) | OSINT / Open Source Intelligence |
-| [Linux Fundamentals Part 1 & 2](writeups/linux-fundamentals.md) | Linux CLI basics |
-| [Guided Pentest: Web](writeups/guided-pentest-web.md) | Web application pentesting basics |
+| [Simple CTF](writeups/simple-ctf.md) | Unguided room: web enumeration, SQL injection, Linux privilege escalation |
+| [Vulnversity](writeups/vulnversity.md) | File upload exploitation + SUID privesc |
+| [Blue — EternalBlue (MS17-010)](writeups/blue-eternalblue.md) | Windows SMB exploitation + hash cracking |
 | [Guided Pentest: Infrastructure](writeups/guided-pentest-infrastructure.md) | Full pentest lab: recon → exploitation → privilege escalation |
+| [Guided Pentest: Web](writeups/guided-pentest-web.md) | Web application pentesting basics |
+| [OverTheWire: Bandit](writeups/overthewire-bandit.md) | Linux / CLI wargame |
+| [OHsint](writeups/ohsint.md) | OSINT / Open Source Intelligence |
+
+## Study Notes
+
+Summaries of concepts and tools from coursework.
+
+| Room / Lab | Topic |
+|---|---|
+| [Linux Fundamentals Part 1 & 2](writeups/linux-fundamentals.md) | Linux CLI basics |
 | [Passive Reconnaissance](writeups/passive-reconnaissance.md) | Recon without touching the target |
 | [Active Reconnaissance](writeups/active-reconnaissance.md) | Recon by directly interacting with the target |
 | [Protocols and Servers 1 & 2](writeups/protocols-and-servers.md) | Core network protocols |
 | [Nmap: Live Host Discovery](writeups/nmap-live-host-discovery.md) | Finding live hosts on a network |
 | [Cyber Kill Chain](writeups/cyber-kill-chain.md) | Attack lifecycle framework |
-| [OverTheWire: Bandit](writeups/overthewire-bandit.md) | Linux / CLI wargame |
 | [Networking Foundations (CCNA 200-301)](writeups/networking-foundations-ccna.md) | Core networking theory |
 | [Python Basics (In Progress)](writeups/python-basics.md) | Scripting fundamentals |
-| [Blue — EternalBlue (MS17-010)](writeups/blue-eternalblue.md) | Windows SMB exploitation + hash cracking |
-| [Vulnversity](writeups/vulnversity.md) | File upload exploitation + SUID privesc |
 | [Penetration Testing Foundations](writeups/penetration-testing-foundations.md) | Pentest types, RoE, methodology |
 | [Network Reconnaissance](writeups/network-reconnaissance.md) | Mapping a network's hosts and services |
 | [Nmap: Advanced Scanning](writeups/nmap-advanced-scanning.md) | Advanced scans, NSE, post-scan analysis |
 | [Web Application Security Fundamentals](writeups/web-application-security-fundamentals.md) | Content discovery, app mapping, server attacks |
 | [Burp Suite](writeups/burp-suite.md) | Proxy, Repeater, Intruder, Extensions |
 | [Web Application Vulnerabilities I](writeups/web-application-vulnerabilities-1.md) | SQLi, CSRF, XSS, SSRF, IDOR |
-| [Simple CTF](writeups/simple-ctf.md) | Unguided room: web enumeration, SQL injection, Linux privilege escalation |
 
 ## Contact
 

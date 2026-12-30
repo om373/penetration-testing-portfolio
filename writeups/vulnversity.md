@@ -5,7 +5,7 @@ Vulnversity is a beginner TryHackMe machine that walks through a complete, small
 
 ## Tools & Techniques Used
 - **Nmap** — scanned the target to find open ports and identify the web server running on a non-standard port.
-- **gobuster** — brute-forced directories on the web server and discovered an file upload page not linked from the visible site.
+- **gobuster** — brute-forced directories on the web server and discovered a file upload page not linked from the visible site.
 - **Malicious file upload** — uploaded a reverse-shell payload disguised with an allowed file extension, since the upload form only checked the file extension rather than the actual file content.
 - **Netcat** — set up a listener to catch the reverse shell connection once the uploaded payload executed on the server.
 - **SUID binary abuse** — after gaining an initial low-privilege shell, found a binary with the SUID bit set that could be abused to escalate to root, since SUID lets a binary run with the file owner's (root's) permissions rather than the current user's.

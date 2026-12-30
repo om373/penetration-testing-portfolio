@@ -14,5 +14,3 @@ Learned how Nmap picks a discovery method depending on whether the target is on 
 
 ## Key Takeaway
 Host discovery is the "map the territory before exploring it" step. Skipping it means wasting time scanning IPs that don't even have a machine behind them — and understanding *why* ARP works locally but ICMP is needed remotely is key to knowing which method to use in different network positions.
-
-*(Next up: TCP SYN/ACK and UDP-based ping techniques — the logical continuation of this topic.)*
