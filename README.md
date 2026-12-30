@@ -38,29 +38,29 @@ Next module: Active Directory Security Testing Basics.
 
 Each writeup covers: what the room/lab was about, the tools and methodology I used, key commands, and what I actually learned from it.
 
-| # | Room / Lab | Topic |
-|---|---|---|
-| 01 | [OHsint](writeups/ohsint.md) | OSINT / Open Source Intelligence |
-| 02 | [Linux Fundamentals Part 1 & 2](writeups/linux-fundamentals.md) | Linux CLI basics |
-| 03 | [Guided Pentest: Web](writeups/guided-pentest-web.md) | Web application pentesting basics |
-| 04 | [Guided Pentest: Infrastructure](writeups/guided-pentest-infrastructure.md) | Full pentest lab: recon → exploitation → privilege escalation |
-| 05 | [Passive Reconnaissance](writeups/passive-reconnaissance.md) | Recon without touching the target |
-| 06 | [Active Reconnaissance](writeups/active-reconnaissance.md) | Recon by directly interacting with the target |
-| 07 | [Protocols and Servers 1 & 2](writeups/protocols-and-servers.md) | Core network protocols |
-| 08 | [Nmap: Live Host Discovery](writeups/nmap-live-host-discovery.md) | Finding live hosts on a network |
-| 09 | [Cyber Kill Chain](writeups/cyber-kill-chain.md) | Attack lifecycle framework |
-| 10 | [OverTheWire: Bandit](writeups/overthewire-bandit.md) | Linux / CLI wargame |
-| 11 | [Networking Foundations (CCNA 200-301)](writeups/networking-foundations-ccna.md) | Core networking theory |
-| 12 | [Python Basics (In Progress)](writeups/python-basics.md) | Scripting fundamentals |
-| 13 | [Blue — EternalBlue (MS17-010)](writeups/blue-eternalblue.md) | Windows SMB exploitation + hash cracking |
-| 14 | [Vulnversity](writeups/vulnversity.md) | File upload exploitation + SUID privesc |
-| 15 | [Penetration Testing Foundations](writeups/penetration-testing-foundations.md) | Pentest types, RoE, methodology |
-| 16 | [Network Reconnaissance](writeups/network-reconnaissance.md) | Mapping a network's hosts and services |
-| 17 | [Nmap: Advanced Scanning](writeups/nmap-advanced-scanning.md) | Advanced scans, NSE, post-scan analysis |
-| 18 | [Web Application Security Fundamentals](writeups/web-application-security-fundamentals.md) | Content discovery, app mapping, server attacks |
-| 19 | [Burp Suite](writeups/burp-suite.md) | Proxy, Repeater, Intruder, Extensions |
-| 20 | [Web Application Vulnerabilities I](writeups/web-application-vulnerabilities-1.md) | SQLi, CSRF, XSS, SSRF, IDOR |
-| 21 | [Simple CTF](writeups/simple-ctf.md) | Unguided room: web enumeration, SQL injection, Linux privilege escalation |
+| Room / Lab | Topic |
+|---|---|
+| [OHsint](writeups/ohsint.md) | OSINT / Open Source Intelligence |
+| [Linux Fundamentals Part 1 & 2](writeups/linux-fundamentals.md) | Linux CLI basics |
+| [Guided Pentest: Web](writeups/guided-pentest-web.md) | Web application pentesting basics |
+| [Guided Pentest: Infrastructure](writeups/guided-pentest-infrastructure.md) | Full pentest lab: recon → exploitation → privilege escalation |
+| [Passive Reconnaissance](writeups/passive-reconnaissance.md) | Recon without touching the target |
+| [Active Reconnaissance](writeups/active-reconnaissance.md) | Recon by directly interacting with the target |
+| [Protocols and Servers 1 & 2](writeups/protocols-and-servers.md) | Core network protocols |
+| [Nmap: Live Host Discovery](writeups/nmap-live-host-discovery.md) | Finding live hosts on a network |
+| [Cyber Kill Chain](writeups/cyber-kill-chain.md) | Attack lifecycle framework |
+| [OverTheWire: Bandit](writeups/overthewire-bandit.md) | Linux / CLI wargame |
+| [Networking Foundations (CCNA 200-301)](writeups/networking-foundations-ccna.md) | Core networking theory |
+| [Python Basics (In Progress)](writeups/python-basics.md) | Scripting fundamentals |
+| [Blue — EternalBlue (MS17-010)](writeups/blue-eternalblue.md) | Windows SMB exploitation + hash cracking |
+| [Vulnversity](writeups/vulnversity.md) | File upload exploitation + SUID privesc |
+| [Penetration Testing Foundations](writeups/penetration-testing-foundations.md) | Pentest types, RoE, methodology |
+| [Network Reconnaissance](writeups/network-reconnaissance.md) | Mapping a network's hosts and services |
+| [Nmap: Advanced Scanning](writeups/nmap-advanced-scanning.md) | Advanced scans, NSE, post-scan analysis |
+| [Web Application Security Fundamentals](writeups/web-application-security-fundamentals.md) | Content discovery, app mapping, server attacks |
+| [Burp Suite](writeups/burp-suite.md) | Proxy, Repeater, Intruder, Extensions |
+| [Web Application Vulnerabilities I](writeups/web-application-vulnerabilities-1.md) | SQLi, CSRF, XSS, SSRF, IDOR |
+| [Simple CTF](writeups/simple-ctf.md) | Unguided room: web enumeration, SQL injection, Linux privilege escalation |
 
 ## Contact
 
